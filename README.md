@@ -82,7 +82,7 @@
 
   <img src="https://github-readme-stats.vercel.app/api?username=MehdiKazemzadeh-dev&show_icons=true&hide_border=true&theme=transparent&rank_icon=github" height="165" alt="GitHub Stats" />
 
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=MehdiKazemzadeh-dev&layout=compact&hide_border=true&theme=transparent&langs_count=8" height="165" alt="Top Languages" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=mehdikazemzadeh&layout=compact&hide_border=true&theme=transparent&langs_count=8" height="165" alt="Top Languages" />
 
 </div>
 
@@ -94,7 +94,7 @@
 
 <div align="center">
 
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=MehdiKazemzadeh-dev&theme=github-compact&hide_border=true&area=true" width="100%" alt="Contribution Activity Graph" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=mehdikazemzadeh&theme=github-compact&hide_border=true&area=true" width="100%" alt="Contribution Activity Graph" />
 
 </div>
 
