@@ -9,7 +9,7 @@
 
 <!-- ==================== INTRODUCTION ==================== -->
 
-<h2 align="center">Hello, World 👋</h2>
+<h2 align="center">Hello, World! 👋</h2>
 
 <p align="center">
   I'm <strong>Mehdi</strong>, a developer passionate about building
